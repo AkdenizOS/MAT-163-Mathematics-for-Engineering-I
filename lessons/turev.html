@@ -1,0 +1,36 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span>
+  <h1>Teğet ve kapalı türev</h1>
+  <p class="lead">İki noktadan geçen doğruyu tek bir noktadaki eğime nasıl dönüştürürsün?</p>
+  <p class="src"><a href="../resources/notes/differentiation.pdf">Türev notları (PDF)</a> · <a href="../resources/books/en/3-derivatives.pdf">Thomas §3 · Derivatives (PDF)</a></p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="turev-1" data-min="3">
+    <h2>İkinci noktayı yaklaştır</h2>
+    <p>$y=x^2$ üzerinde $(2,4)$ ile $(2+h,(2+h)^2)$ noktalarını birleştir. $h=1$ için eğim 5, $h=0.1$ için 4.1.</p>
+    <div class="box box--intuition">Kesen (secant) eğimi $4+h$ olduğundan teğet (tangent) eğimi 4 olur.</div>
+  </section>
+  <section class="lsec" id="turev-2" data-min="3">
+    <h2>Fark oranını sadeleştir</h2>
+    <p>Payı açınca $(2+h)^2-4=4h+h^2$ bulunur. $h$ sıfırdan farklıyken bölme yapabilirsin.</p>
+    <div class="box box--rule">Türev (derivative) $f&#x27;(a)=\lim_{h\to0}(f(a+h)-f(a))/h$. Teğet denklemi $y-f(a)=f&#x27;(a)(x-a)$ olur.</div>
+    <div class="quiz" id="turev-kontrol-1">
+      <p class="quiz__q">$y=x^2$ için $x=3$ noktasında eğim kaçtır?</p>
+      <button class="quiz__opt" data-correct>6<span class="why">$2x$ eğimi, $x^2$ yüksekliği verir.</span></button>
+      <button class="quiz__opt">9<span class="why">$2x$ eğimi, $x^2$ yüksekliği verir.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="turev-3" data-min="3">
+    <h2>Çemberde eğimi izle</h2>
+    <p>$x^2+y^2=25$ üzerinde $y$ de $x$ ile değişir. Zincir kuralıyla (chain rule) $2x+2yy&#x27;=0$ elde edilir.</p>
+    <div class="box box--example">$(3,4)$ noktasında $y&#x27;=-3/4$. Dik kesişen bir doğrunun eğimi $4/3$ olur.</div>
+    <div class="box box--trap">$y=0$ iken $y$ ile bölme yapma. Çemberin bu noktalarında teğet düşeydir.</div>
+    <div class="quiz" id="turev-kontrol-2">
+      <p class="quiz__q">$x^2+y^2=25$ üzerinde $(4,3)$ noktasındaki eğim nedir?</p>
+      <button class="quiz__opt">$4/3$<span class="why">$y'=-x/y$ olduğundan ilk bölgede eğim negatiftir.</span></button>
+      <button class="quiz__opt" data-correct>$-4/3$<span class="why">$y'=-x/y$ olduğundan ilk bölgede eğim negatiftir.</span></button>
+    </div>
+    <div data-exam-ref="2023-final-q2"></div>
+    <div data-exam-ref="2023-final-q3"></div>
+  </section>
+</article>

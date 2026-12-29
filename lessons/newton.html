@@ -1,0 +1,55 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span>
+  <h1>Newton yöntemiyle kök bulma</h1>
+  <p class="lead">Hesap makinesinin karekök tuşunu kullanmadan 2’nin karekökünü yaklaşım adımlarıyla bul.</p>
+  <p class="src"><a href="../resources/books/en/4-applications.pdf">Thomas §4 · Applications of Derivatives (PDF)</a></p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="newton-1" data-min="3">
+    <h2>Kökü aralığa al</h2>
+    <p>$f(x)=x^2-2$ için $f(1)=-1$ ve $f(2)=2$. Grafik ekseni en az bir kez keser.</p>
+    <div class="box box--intuition">Ara değer teoremi (intermediate value theorem) süreklilik ve zıt işaretlerle kökün varlığını garanti eder.</div>
+  </section>
+  <section class="lsec" id="newton-2" data-min="3">
+    <h2>Teğetin sıfırını çöz</h2>
+    <p>$x_n$ noktasında teğet denklemini sıfıra eşitle. $0=f(x_n)+f&#x27;(x_n)(x_{n+1}-x_n)$ elde edilir.</p>
+    <div class="box box--rule">Newton adımı (Newton iteration) $x_{n+1}=x_n-f(x_n)/f&#x27;(x_n)$ biçimindedir.</div>
+    <div class="quiz" id="newton-kontrol-1">
+      <p class="quiz__q">$x^2-2$ için $x_0=1$ ise $x_1$ kaçtır?</p>
+      <button class="quiz__opt" data-correct>1.5<span class="why">Negatif fonksiyon değerini çıkarınca 1’e yarım eklenir.</span></button>
+      <button class="quiz__opt">0.5<span class="why">Negatif fonksiyon değerini çıkarınca 1’e yarım eklenir.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="newton-3" data-min="3">
+    <h2>Kalana bak</h2>
+    <p>$x_0=2$ ile başla. İlk teğet ekseni 1.5’te keser. Sonraki adımda $1.5-0.25/3$ hesaplanır.</p>
+    <div class="box box--example">İkinci yaklaşım $17/12$. Kalan (residual) $</div>
+    <div class="box box--trap">f(17/12)</div>
+    <div id="newton-lab"></div>
+    <div class="quiz" id="newton-kontrol-2">
+      <p class="quiz__q">$x^2-2$ için $x_0=0$ ile adım atılır mı?</p>
+      <button class="quiz__opt">Evet<span class="why">Paydadaki $2x_0$ sıfırdır.</span></button>
+      <button class="quiz__opt" data-correct>Hayır<span class="why">Paydadaki $2x_0$ sıfırdır.</span></button>
+    </div>
+    <div data-exam-ref="2023-final-q6"></div>
+  </section>
+</article>
+<script>
+(() => {
+  const frames = [];
+  let x = 2;
+  for (let i = 0; i <= 4; i++) {
+    const residual = x * x - 2;
+    frames.push({ value: "x" + i + " = " + x.toFixed(9), caption: "Mutlak kalan ≈ " + Math.abs(residual).toPrecision(4) });
+    x -= residual / (2 * x);
+  }
+  Lab.stepper(document.getElementById("newton-lab"), {
+    title: "Karekök yaklaşımı",
+    frames,
+    render(frame, index, stage) {
+      stage.style.color = "var(--accent)";
+      stage.textContent = frame.value;
+    }
+  });
+})();
+</script>

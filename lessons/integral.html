@@ -1,0 +1,54 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Ek çalışma</span>
+  <h1>Toplamdan belirli integrale</h1>
+  <p class="lead">Hız saniyede $2t$ metre ise ilk iki saniyede kaç metre yol alırsın?</p>
+  <p class="src"><a href="../resources/books/en/5-integrals.pdf">Thomas §5 · Integrals (PDF)</a></p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="integral-1" data-min="3">
+    <h2>Dikdörtgenleri kur</h2>
+    <p>İki saniyeyi birer saniyelik parçalara ayır. Sol uç hızları 0 ve 2, sağ uç hızları 2 ve 4 olur.</p>
+    <div class="box box--intuition">Sol toplam 2, sağ toplam 6 metredir. Hız arttığı için gerçek yol ikisinin arasındadır.</div>
+  </section>
+  <section class="lsec" id="integral-2" data-min="3">
+    <h2>Aralığı incelt</h2>
+    <p>Dört eşit parçada genişlik 0.5 olur. Sol toplam $(0+1+2+3)/2=3$, sağ toplam 5 çıkar.</p>
+    <div class="box box--rule">Riemann toplamında (Riemann sum) her yükseklik kendi genişliğiyle çarpılır. Sürekli hız için en büyük genişlik sıfıra giderken toplam belirli integrale yaklaşır.</div>
+    <div class="quiz" id="integral-kontrol-1">
+      <p class="quiz__q">$[0,3]$ aralığında 6 eşit parçanın genişliği nedir?</p>
+      <button class="quiz__opt" data-correct>0.5<span class="why">Aralık uzunluğu parça sayısına bölünür.</span></button>
+      <button class="quiz__opt">2<span class="why">Aralık uzunluğu parça sayısına bölünür.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="integral-3" data-min="3">
+    <h2>İlkeli kullan</h2>
+    <p>$t^2$ fonksiyonunun türevi $2t$. Analizin temel teoremi (fundamental theorem of calculus) toplamın limitini uç değerlerle verir.</p>
+    <div class="box box--example">$\int_0^2 2t\,dt=[t^2]_0^2=4$ metre. Sabit terim iki uçta birbirini götürür.</div>
+    <div class="box box--trap">Hız işaret değiştirirse integral yer değiştirmeyi verir. Toplam yol için hızın mutlak değerini al.</div>
+    <div id="integral-lab"></div>
+    <div class="quiz" id="integral-kontrol-2">
+      <p class="quiz__q">$\int_{-1}^1 x\,dx$ kaçtır?</p>
+      <button class="quiz__opt">1<span class="why">Tek fonksiyonun simetrik aralıktaki işaretli alanları birbirini götürür.</span></button>
+      <button class="quiz__opt" data-correct>0<span class="why">Tek fonksiyonun simetrik aralıktaki işaretli alanları birbirini götürür.</span></button>
+    </div>
+  </section>
+</article>
+<script>
+(() => {
+  const frames = [];
+  for (let n = 2; n <= 64; n *= 2) {
+    const width = 2 / n;
+    let left = 0;
+    for (let i = 0; i < n; i++) left += 2 * i * width * width;
+    frames.push({ value: left + " ≤ 4 ≤ " + (left + 4 * width), caption: n + " parça · Toplamlar arasındaki fark " + 4 * width + " m" });
+  }
+  Lab.stepper(document.getElementById("integral-lab"), {
+    title: "Sol ve sağ toplamlar",
+    frames,
+    render(frame, index, stage) {
+      stage.style.color = "var(--accent)";
+      stage.textContent = frame.value;
+    }
+  });
+})();
+</script>

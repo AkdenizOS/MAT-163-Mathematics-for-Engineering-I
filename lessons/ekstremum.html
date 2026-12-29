@@ -1,0 +1,36 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span>
+  <h1>Ekstremum ve eniyileme</h1>
+  <p class="lead">Bir dikdörtgenin çevresi 20 metre. Alanı en büyük yapan kenarı seç.</p>
+  <p class="src"><a href="../resources/books/en/4-applications.pdf">Thomas §4 · Applications of Derivatives (PDF)</a></p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="ekstremum-1" data-min="3">
+    <h2>Tek değişkene indir</h2>
+    <p>Kenarlar $x$ ve $10-x$ olur. $x=2$ için alan 16, $x=4$ için 24. Artış sürer mi?</p>
+    <div class="box box--intuition">Amaç fonksiyonu (objective function) $A(x)=10x-x^2$. Sınır durumlarını da katarsan $0\le x\le10$.</div>
+  </section>
+  <section class="lsec" id="ekstremum-2" data-min="3">
+    <h2>Adayları karşılaştır</h2>
+    <p>$A&#x27;=10-2x$ yalnızca 5’te sıfır olur. Önce pozitif, sonra negatif olduğu için alan burada tepe yapar.</p>
+    <div class="box box--rule">Kapalı aralıkta sürekli fonksiyonun mutlak maksimumu (absolute maximum) için uçları ve içeride türevin sıfır ya da tanımsız olduğu noktaları karşılaştır.</div>
+    <div class="quiz" id="ekstremum-kontrol-1">
+      <p class="quiz__q">$[0,2]$ üzerinde $f(x)=x^2$ nerede en büyüktür?</p>
+      <button class="quiz__opt">$x=0$<span class="why">Fonksiyon pozitif tarafta artar ve sağ uçta 4 olur.</span></button>
+      <button class="quiz__opt" data-correct>$x=2$<span class="why">Fonksiyon pozitif tarafta artar ve sağ uçta 4 olur.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="ekstremum-3" data-min="3">
+    <h2>Eğrilik değişimini sına</h2>
+    <p>$A(0)=A(10)=0$ ve $A(5)=25$. Ayrıca $A&#x27;&#x27;=-2$ olduğu için grafik boyunca eğrilik aşağı yönlüdür.</p>
+    <div class="box box--example">$f(x)=x^3$ için $f&#x27;&#x27;=6x$ sıfırda işaret değiştirir. Burası büküm noktasıdır (inflection point).</div>
+    <div class="box box--trap">$x^4$ için ikinci türev sıfırda kaybolur ama işaret değiştirmez. Bilet gibi ayrık miktarlarda izin verilen komşu değerleri de dene.</div>
+    <div class="quiz" id="ekstremum-kontrol-2">
+      <p class="quiz__q">$x^3$ fonksiyonunda sıfır yerel maksimum mudur?</p>
+      <button class="quiz__opt" data-correct>Hayır<span class="why">Birinci türev sıfırın iki yanında da pozitiftir.</span></button>
+      <button class="quiz__opt">Evet<span class="why">Birinci türev sıfırın iki yanında da pozitiftir.</span></button>
+    </div>
+    <div data-exam-ref="2023-final-q1"></div>
+    <div data-exam-ref="2023-final-q4"></div>
+  </section>
+</article>

@@ -1,0 +1,37 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span>
+  <h1>Limit ve hata payı</h1>
+  <p class="lead">Girdiyi ne kadar daraltırsan çıktı hedefe yüzde bir kadar yaklaşır?</p>
+  <p class="src"><a href="../resources/notes/lecture/limit-2023-fall.pdf">Limit · 2023 güz (PDF)</a></p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="limit-1" data-min="3">
+    <h2>Hedefi belirle</h2>
+    <p>$f(x)=2x+1$ ve $x=3$ için hedef 7. Girdideki 0.01 sapma çıktıda 0.02 sapmaya dönüşür.</p>
+    <div class="box box--intuition">Limit (limit), noktaya yakın değerlerin davranışını anlatır. Tek noktadaki değeri silmek komşuları değiştirmez.</div>
+  </section>
+  <section class="lsec" id="limit-2" data-min="3">
+    <h2>Hata bandını geri çöz</h2>
+    <p>$</p>
+    <div class="box box--rule">f(x)-7</div>
+    <div class="box box--trap">=2</div>
+    <div class="quiz" id="limit-kontrol-1">
+      <p class="quiz__q">$4x$ için çıktı hatası 0.04 altında kalsın. Hangi girdi sınırı yeterli?</p>
+      <button class="quiz__opt">0.04<span class="why">Girdi hatası dörtle çarpılır.</span></button>
+      <button class="quiz__opt" data-correct>0.01<span class="why">Girdi hatası dörtle çarpılır.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="limit-3" data-min="3">
+    <h2>Sinüs oranını tanı</h2>
+    <p>$\sin(5x)/x$ ifadesinde paydanın içine 5 yerleştir. Dengeyi korumak için dışarıya da 5 çarpanı koy.</p>
+    <div class="box box--example">$u=5x$ ile $5\sin(u)/u\to5$ çünkü radyan ölçüsünde $\sin(u)/u\to1$ iken $u\to0$.</div>
+    <div class="box box--trap">$0/0$ bir belirsizliktir (indeterminate form). Doğrudan sıfır yazmak katsayıyı kaybettirir.</div>
+    <div class="quiz" id="limit-kontrol-2">
+      <p class="quiz__q">$x\to0$ iken $x/\sin(3x)$ nereye yaklaşır?</p>
+      <button class="quiz__opt" data-correct>$1/3$<span class="why">$3x/\sin(3x)$ bire yaklaşır, dışarıda $1/3$ kalır.</span></button>
+      <button class="quiz__opt">3<span class="why">$3x/\sin(3x)$ bire yaklaşır, dışarıda $1/3$ kalır.</span></button>
+    </div>
+    <div data-exam-ref="2023-vize-q1"></div>
+    <div data-exam-ref="2023-vize-q2"></div>
+  </section>
+</article>

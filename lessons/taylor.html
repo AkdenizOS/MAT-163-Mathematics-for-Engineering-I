@@ -1,0 +1,35 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span>
+  <h1>Taylor polinomu ve hata sınırı</h1>
+  <p class="lead">Sıfır çevresinde kosinüsü bir parabolle değiştirirsen ne kadar hata yaparsın?</p>
+  <p class="src"><a href="../resources/books/thomas-calculus.pdf">Thomas Calculus in SI Units (PDF)</a></p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="taylor-1" data-min="3">
+    <h2>Merkezi seç</h2>
+    <p>$\cos(0)=1$ ve $-\sin(0)=0$. Yalnızca teğeti kullanırsan her noktada 1 tahmini çıkar.</p>
+    <div class="box box--intuition">Maclaurin polinomu (Maclaurin polynomial), merkezi sıfır olan Taylor polinomudur. İkinci türev eğriliği hesaba katar.</div>
+  </section>
+  <section class="lsec" id="taylor-2" data-min="3">
+    <h2>Katsayıları eşleştir</h2>
+    <p>$a+bx+cx^2$ için ikinci türev $2c$. Kosinüsün sıfırdaki ikinci türevi $-1$ olduğundan $c=-1/2$.</p>
+    <div class="box box--rule">$P_2(x)=f(0)+f&#x27;(0)x+f&#x27;&#x27;(0)x^2/2!$. Her katsayıyı ilgili faktöriyelle böl.</div>
+    <div class="quiz" id="taylor-kontrol-1">
+      <p class="quiz__q">$e^x$ için sıfır merkezli Taylor açılımında $x^2$ katsayısı kaçtır?</p>
+      <button class="quiz__opt">1<span class="why">İkinci türevin merkezdeki değeri 2 faktöriyele bölünür.</span></button>
+      <button class="quiz__opt" data-correct>$1/2$<span class="why">İkinci türevin merkezdeki değeri 2 faktöriyele bölünür.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="taylor-3" data-min="3">
+    <h2>Kalanı sınırla</h2>
+    <p>$x=0.5$ için $P_2=1-0.25/2=0.875$. Üçüncü türev $\sin x$ olduğundan mutlak değeri 1’i aşmaz.</p>
+    <div class="box box--example">Lagrange kalanı (remainder) için $</div>
+    <div class="box box--trap">R_2</div>
+    <div class="quiz" id="taylor-kontrol-2">
+      <p class="quiz__q">$P_2$ için Lagrange sınırında hangi türev kullanılır?</p>
+      <button class="quiz__opt" data-correct>Üçüncü<span class="why">Kalan, polinom derecesinin bir üstündeki türevle sınırlanır.</span></button>
+      <button class="quiz__opt">İkinci<span class="why">Kalan, polinom derecesinin bir üstündeki türevle sınırlanır.</span></button>
+    </div>
+    <div data-exam-ref="2023-final-q5"></div>
+  </section>
+</article>

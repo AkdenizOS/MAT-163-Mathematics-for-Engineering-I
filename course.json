@@ -1,0 +1,149 @@
+{
+  "version": 2,
+  "code": "MAT 163",
+  "slug": "mat-163",
+  "repo": "MAT-163-Mathematics-for-Engineering-I",
+  "title": "Mathematics for Engineering I",
+  "program": "cse",
+  "year": 1,
+  "lead": "Grafik ve limitten başlayıp türevle eniyileme, kök bulma ve integral hesabına ilerle.",
+  "parts": [
+    {
+      "title": "Vize · Fonksiyonlar ve limit",
+      "exam": "vize",
+      "items": [
+        {
+          "kind": "lesson",
+          "slug": "grafik",
+          "file": "lessons/grafik.html",
+          "title": "Grafiği okumak",
+          "min": 9
+        },
+        {
+          "kind": "lesson",
+          "slug": "limit",
+          "file": "lessons/limit.html",
+          "title": "Limit ve hata payı",
+          "min": 9
+        }
+      ]
+    },
+    {
+      "title": "Final · Türev ve uygulamaları",
+      "exam": "final",
+      "items": [
+        {
+          "kind": "lesson",
+          "slug": "turev",
+          "file": "lessons/turev.html",
+          "title": "Teğet ve kapalı türev",
+          "min": 9
+        },
+        {
+          "kind": "lesson",
+          "slug": "ekstremum",
+          "file": "lessons/ekstremum.html",
+          "title": "Ekstremum ve eniyileme",
+          "min": 9
+        },
+        {
+          "kind": "lesson",
+          "slug": "newton",
+          "file": "lessons/newton.html",
+          "title": "Newton yöntemiyle kök bulma",
+          "min": 9
+        },
+        {
+          "kind": "lesson",
+          "slug": "taylor",
+          "file": "lessons/taylor.html",
+          "title": "Taylor polinomu ve hata sınırı",
+          "min": 9
+        }
+      ]
+    },
+    {
+      "title": "İntegral",
+      "items": [
+        {
+          "kind": "lesson",
+          "slug": "integral",
+          "file": "lessons/integral.html",
+          "title": "Toplamdan belirli integrale",
+          "min": 9
+        }
+      ]
+    },
+    {
+      "title": "Tekrar",
+      "items": [
+        {
+          "kind": "questions",
+          "title": "Çıkmış sorular ve alıştırmalar"
+        },
+        {
+          "kind": "note",
+          "title": "Ders bilgileri",
+          "file": "course-info.md"
+        }
+      ]
+    }
+  ],
+  "questions": "exams/questions.json",
+  "resources": [
+    {
+      "file": "resources/notes/lecture/limit-2023-fall.pdf",
+      "title": "Limit · 2023 güz",
+      "group": "Notlar"
+    },
+    {
+      "file": "resources/notes/differentiation.pdf",
+      "title": "Türev notları",
+      "group": "Notlar"
+    },
+    {
+      "file": "resources/books/en/3-derivatives.pdf",
+      "title": "Thomas §3 · Derivatives",
+      "group": "Kitaplar"
+    },
+    {
+      "file": "resources/books/en/4-applications.pdf",
+      "title": "Thomas §4 · Applications of Derivatives",
+      "group": "Kitaplar"
+    },
+    {
+      "file": "resources/books/en/5-integrals.pdf",
+      "title": "Thomas §5 · Integrals",
+      "group": "Kitaplar"
+    },
+    {
+      "file": "resources/books/thomas-calculus.pdf",
+      "title": "Thomas Calculus in SI Units",
+      "group": "Kitaplar"
+    },
+    {
+      "file": "resources/books/thomas-solutions.pdf",
+      "title": "Thomas Calculus · 12. baskı çözümleri",
+      "group": "Kitaplar"
+    },
+    {
+      "file": "resources/books/tr/3-derivatives.pdf",
+      "title": "Türevler",
+      "group": "Kitaplar"
+    },
+    {
+      "file": "resources/books/tr/4-applications.pdf",
+      "title": "Türev uygulamaları",
+      "group": "Kitaplar"
+    },
+    {
+      "file": "resources/books/tr/5-integrals.pdf",
+      "title": "İntegraller",
+      "group": "Kitaplar"
+    }
+  ],
+  "start": {
+    "title": "İlk dersten başla",
+    "page": "?konu=grafik"
+  }
+}

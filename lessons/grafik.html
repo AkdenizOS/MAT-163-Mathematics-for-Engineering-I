@@ -1,0 +1,37 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span>
+  <h1>Grafiği okumak</h1>
+  <p class="lead">Bir sinüs dalgasının tepe noktası nereye taşınır? Bir kesrin grafiği uzakta hangi doğruyu izler?</p>
+  <p class="src"><a href="../resources/notes/lecture/limit-2023-fall.pdf">Limit · 2023 güz (PDF)</a></p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="grafik-1" data-min="3">
+    <h2>Bir periyodu işaretle</h2>
+    <p>$2\sin(\pi(x-1))+3$ için $x=1$ yaz. Sinüsün içi sıfır, yükseklik 3. Çeyrek tur sonra ilk tepeyi bul.</p>
+    <div class="box box--intuition">Genlik (amplitude) 2, orta çizgi $y=3$. İç açı $\pi/2$ olduğunda $x=1.5$ ve yükseklik 5 olur.</div>
+  </section>
+  <section class="lsec" id="grafik-2" data-min="3">
+    <h2>Ölçeği ayır</h2>
+    <p>$A\sin(B(x-c))+d$ biçiminde $c$ yatay kaymayı, $d$ orta çizgiyi verir.</p>
+    <div class="box box--rule">Periyot (period) $2\pi/</div>
+    <div class="box box--trap">B</div>
+    <div class="quiz" id="grafik-kontrol-1">
+      <p class="quiz__q">$\sin(4x)$ için periyot kaçtır?</p>
+      <button class="quiz__opt" data-correct>$\pi/2$<span class="why">İç açı $4T=2\pi$ koşulunu sağlar.</span></button>
+      <button class="quiz__opt">$4\pi$<span class="why">İç açı $4T=2\pi$ koşulunu sağlar.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="grafik-3" data-min="3">
+    <h2>Uzak davranışı bul</h2>
+    <p>$x^2=(x-2)(x+2)+4$ eşitliğini kullan. Bölünce $x^2/(x+2)=x-2+4/(x+2)$. Son terim iki uçta da sıfıra yaklaşır.</p>
+    <div class="box box--example">Eğik asimptot (oblique asymptote) $y=x-2$. $x=-2$ noktasında pay sıfır olmadığı için dikey asimptot da vardır.</div>
+    <div class="box box--trap">Ortak çarpan tamamen sadeleşirse o noktada delik kalabilir. Paydayı sıfırlamak tek başına yeterli değildir.</div>
+    <div class="quiz" id="grafik-kontrol-2">
+      <p class="quiz__q">$(x^2-1)/(x-1)$ için $x=1$ noktasında ne var?</p>
+      <button class="quiz__opt">Dikey asimptot<span class="why">Sadeleşen ifade $x+1$ ve limit 2 olur.</span></button>
+      <button class="quiz__opt" data-correct>Delik<span class="why">Sadeleşen ifade $x+1$ ve limit 2 olur.</span></button>
+    </div>
+    <div data-exam-ref="2023-vize-q3"></div>
+    <div data-exam-ref="2023-vize-q4"></div>
+  </section>
+</article>
